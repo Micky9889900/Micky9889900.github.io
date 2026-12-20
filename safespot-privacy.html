@@ -28,9 +28,9 @@
       <li><strong>Phone Health, Battery, Thermal, RAM, Storage &amp; Phone Lab:</strong> Device readings, hardware tests, benchmarks, FrostCore Advisor answers, and diagnostic history are processed and stored locally on your device.</li>
       <li><strong>Microphone (Hardware Test, Sound Meter &amp; Voice Recorder):</strong> Hardware Test and Sound Meter process audio only in memory. Voice Recorder saves recordings strictly locally on your device so you can play, share, or delete them. Audio is never uploaded to FrostCore Labs.</li>
       <li><strong>Camera (QR Scanner, Camera Live Translator, Magnifier &amp; Mirror, Document Scanner, Flashlight):</strong> Camera frames are processed locally on your device using Google ML Kit / CameraX. Images and video previews are never uploaded to FrostCore Labs.</li>
-      <li><strong>Photos &amp; Videos (Storage &amp; Duplicates, Image Compressor, EXIF Inspector, Color Picker):</strong> Scans and edits run locally. Files are only deleted when you explicitly select them and confirm Android's delete dialog.</li>
+      <li><strong>Photos &amp; Videos (Storage Review, Image Compressor, EXIF Inspector, Color Picker):</strong> SafeSpot uses Android's built-in Photo Picker and system file picker (Storage Access Framework) rather than requesting broad gallery permissions. Only the specific items you pick are processed locally on your device.</li>
       <li><strong>Smart Alerts &amp; Security Check:</strong> Periodic 15-minute background checks for battery temperature, charging state, low storage, security patch date, open Wi-Fi (Android 12+, without location permission), new app installs, and optional screen-time limits run strictly on your device. No alert or device-security data is uploaded.</li>
-      <li><strong>Storage Breakdown:</strong> The Storage screen reads app, photo, and video sizes locally on your device only when you grant Usage Access or media permission. This information never leaves your phone.</li>
+      <li><strong>Storage Breakdown:</strong> The Storage screen reads overall device storage and (if you optionally grant Usage Access) total app storage locally on your device. This information never leaves your phone.</li>
       <li><strong>Usage Access (Screen Time &amp; Digital Detox):</strong> If you manually grant Usage Access in Android Settings, screen-time stats stay strictly on your phone.</li>
       <li><strong>Passwords, Snippets &amp; Emergency Kit:</strong> Generated passwords are never stored. Clipboard snippets, emergency contacts, and medical notes are stored only locally on your phone.</li>
       <li><strong>Photo, PDF, Video &amp; 3D Wallpaper Tools:</strong> Background removal, photo resizing, PDF creation/merging/compression, video compression, local notes/checklists, and 3D parallax wallpapers all run strictly offline on your phone.</li>
@@ -50,7 +50,6 @@
     <ul>
       <li><code>CAMERA</code> — QR Scanner, Camera Translator, Document Scanner.</li>
       <li><code>RECORD_AUDIO</code> — Optional; only when you run the Hardware Mic Test or Sound Meter.</li>
-      <li><code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code> (Android 13+) / <code>READ_EXTERNAL_STORAGE</code> (Android 12 and below) — Only for Storage &amp; Duplicates.</li>
       <li><code>PACKAGE_USAGE_STATS</code> — Optional; only when you enable Usage Access for Screen Time / Digital Detox / Last Used app sorting.</li>
       <li><code>POST_NOTIFICATIONS</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code> — Optional; only when you turn on the Battery Charge Alarm or opt-in Maintenance Reminders.</li>
       <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>VIBRATE</code>, <code>NFC</code> (hardware optional) — Network info, speed test, ads, haptic test, and NFC status.</li>

@@ -1,39 +1,63 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SafeSpot: Spy Scanner &amp; VPN - Privacy Policy</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 1em;line-height:1.6;color:#1b1f2a}h1{color:#0B2A6B}h2{color:#0B2A6B;margin-top:1.6em}</style></head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Phone Toolbox: Battery &amp; Files</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1e293b; background: #f8fafc; margin: 0; padding: 24px; }
+    main { max-width: 780px; margin: 0 auto; background: #ffffff; border-radius: 12px; padding: 28px; box-shadow: 0 1px 4px rgba(15,23,42,0.08); }
+    h1 { color: #0f172a; margin-top: 0; }
+    h2 { color: #1d4ed8; margin-top: 24px; }
+    ul { padding-left: 20px; }
+    .meta { color: #64748b; font-size: 0.95em; }
+  </style>
+</head>
 <body>
-<h1>SafeSpot: Spy Scanner &amp; VPN - Privacy Policy</h1>
-<p><em>Last updated: October 31, 2026</em></p>
-<p>SafeSpot (package <code>com.safespot.scanner</code>) is a free, open-source (GPL-3.0) app developed by SafeSpot Team. This policy explains what data the app handles.</p>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>App:</strong> Phone Toolbox: Battery &amp; Files (<code>com.safespot.scanner</code>)<br />
+    <strong>Developer:</strong> FrostCore Labs<br />
+    <strong>Effective date:</strong> December 20, 2026 (v2.0.0)<br />
+    <strong>Contact:</strong> <a href="mailto:safespot.crashreports@gmail.com">safespot.crashreports@gmail.com</a></p>
 
-<h2>1. On-device scanning</h2>
-<p>All scans run locally on your device. To find stalkerware and malware, SafeSpot reads the list of installed apps (using the QUERY_ALL_PACKAGES permission), their permissions, signing certificates, install source, and whether they use accessibility, device-admin or notification-listener access. It can also compute SHA-256 hashes of app files and of APK files in a folder you choose. <strong>This information never leaves your device</strong>, except for the optional hash lookup described below. Scan history, streaks and settings are stored only on your device and are deleted when you uninstall the app.</p>
+    <p>Phone Toolbox: Battery &amp; Files is designed to keep your personal files, device diagnostics, and utility data on your phone. We do not run user accounts, and we do not upload your photos, videos, microphone audio, scans, passwords, emergency notes, or app usage history to our own servers.</p>
 
-<h2>2. Optional cloud hash lookup (MalwareBazaar)</h2>
-<p>If you turn it on (it is off by default), SafeSpot sends <strong>only the SHA-256 hashes</strong> of sideloaded apps and of files you scanned to MalwareBazaar, a service run by abuse.ch, to check whether they are known malware. It never sends files, app names or personal data. abuse.ch's own terms and privacy policy apply: <a href="https://abuse.ch/">abuse.ch</a>.</p>
+    <h2>1. On-Device Processing</h2>
+    <ul>
+      <li><strong>Phone Health, Battery, Thermal, RAM, Storage &amp; Phone Lab:</strong> Device readings, hardware tests, benchmarks, FrostCore Advisor answers, and diagnostic history are processed and stored locally on your device.</li>
+      <li><strong>Microphone (Hardware Test, Sound Meter &amp; Voice Recorder):</strong> Hardware Test and Sound Meter process audio only in memory. Voice Recorder saves recordings strictly locally on your device so you can play, share, or delete them. Audio is never uploaded to FrostCore Labs.</li>
+      <li><strong>Camera (QR Scanner, Camera Live Translator, Magnifier &amp; Mirror, Document Scanner, Flashlight):</strong> Camera frames are processed locally on your device using Google ML Kit / CameraX. Images and video previews are never uploaded to FrostCore Labs.</li>
+      <li><strong>Photos &amp; Videos (Storage &amp; Duplicates, Image Compressor, EXIF Inspector, Color Picker):</strong> Scans and edits run locally. Files are only deleted when you explicitly select them and confirm Android's delete dialog.</li>
+      <li><strong>Smart Alerts &amp; Security Check:</strong> Periodic 15-minute background checks for battery temperature, charging state, low storage, security patch date, open Wi-Fi (Android 12+, without location permission), new app installs, and optional screen-time limits run strictly on your device. No alert or device-security data is uploaded.</li>
+      <li><strong>Storage Breakdown:</strong> The Storage screen reads app, photo, and video sizes locally on your device only when you grant Usage Access or media permission. This information never leaves your phone.</li>
+      <li><strong>Usage Access (Screen Time &amp; Digital Detox):</strong> If you manually grant Usage Access in Android Settings, screen-time stats stay strictly on your phone.</li>
+      <li><strong>Passwords, Snippets &amp; Emergency Kit:</strong> Generated passwords are never stored. Clipboard snippets, emergency contacts, and medical notes are stored only locally on your phone.</li>
+      <li><strong>Photo, PDF, Video &amp; 3D Wallpaper Tools:</strong> Background removal, photo resizing, PDF creation/merging/compression, video compression, local notes/checklists, and 3D parallax wallpapers all run strictly offline on your phone.</li>
+      <li><strong>On-Device Translation:</strong> Language packs are downloaded on demand by Google ML Kit and run offline once downloaded.</li>
+    </ul>
 
-<h2>3. Database and server-list updates</h2>
-<p>The app downloads public threat databases and the VPN server list from <code>micky9889900.github.io</code> (GitHub Pages) and from <code>vpngate.net</code>. These requests are ordinary web requests. Like any web server, those hosts can see your IP address. GitHub's privacy statement applies to GitHub Pages.</p>
+    <h2>2. Third-Party Services &amp; Network Requests</h2>
+    <ul>
+      <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> This app shows ads from Google AdMob. Where required (such as EEA/UK), we ask for consent via Google's UMP consent form. AdMob may collect device identifiers (Advertising ID), approximate location, and ad interaction data under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+      <li><strong>Internet Speed Test (Cloudflare):</strong> When you run the Internet Speed Test or Quick Connection Check, the app sends test download/upload traffic to Cloudflare's public speed test endpoints (<code>https://speed.cloudflare.com</code>). Cloudflare receives your IP address as part of standard network traffic under <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's Privacy Policy</a>.</li>
+      <li><strong>Currency Exchange Rates:</strong> The Currency Converter fetches public rates from <code>https://open.er-api.com/v6/latest/EUR</code> and caches them locally for offline use.</li>
+      <li><strong>Google Play In-App Review:</strong> Optionally lets you rate the app through Google Play's native review dialog.</li>
+      <li><strong>Optional Crash Reports:</strong> If the app crashes, a crash screen lets you review the technical log and optionally email it to <a href="mailto:safespot.crashreports@gmail.com">safespot.crashreports@gmail.com</a> using your email app.</li>
+    </ul>
 
-<h2>4. VPN</h2>
-<p>SafeSpot's VPN uses Android's VpnService and the open-source OpenVPN client (ics-openvpn). It connects to free <strong>volunteer-run servers of the VPN Gate Academic Experiment</strong> (University of Tsukuba, Japan), not to servers run by us. <strong>We do not operate these servers, and we do not log, inspect, modify, or sell your traffic or browsing activity.</strong> No ads or tracking are injected into VPN traffic. VPN Gate and its volunteer operators may keep connection logs under their own policy (<a href="https://www.vpngate.net/en/about_abuse.aspx">VPN Gate policy</a>), so don't use the free servers for sensitive activity. The app measures ping times to servers and shows data counters locally. If you enable "Malware-blocking DNS", DNS queries made while connected go to Quad9 (<a href="https://quad9.net/privacy/policy/">Quad9 privacy policy</a>).</p>
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><code>CAMERA</code> — QR Scanner, Camera Translator, Document Scanner.</li>
+      <li><code>RECORD_AUDIO</code> — Optional; only when you run the Hardware Mic Test or Sound Meter.</li>
+      <li><code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code> (Android 13+) / <code>READ_EXTERNAL_STORAGE</code> (Android 12 and below) — Only for Storage &amp; Duplicates.</li>
+      <li><code>PACKAGE_USAGE_STATS</code> — Optional; only when you enable Usage Access for Screen Time / Digital Detox / Last Used app sorting.</li>
+      <li><code>POST_NOTIFICATIONS</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code> — Optional; only when you turn on the Battery Charge Alarm or opt-in Maintenance Reminders.</li>
+      <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>VIBRATE</code>, <code>NFC</code> (hardware optional) — Network info, speed test, ads, haptic test, and NFC status.</li>
+    </ul>
 
-<h2>5. Advertising (Google AdMob)</h2>
-<p>SafeSpot shows ads using Google AdMob. AdMob may collect and process data such as your device's advertising ID, IP address and ad-interaction data to serve and measure ads. Where required (for example in the EEA, UK and Switzerland), SafeSpot shows Google's User Messaging Platform consent form before any personalized ads, and you can change your choice later. You can reset or delete your advertising ID in Android settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>.</p>
-
-<h2>6. Notifications</h2>
-<p>If you enable the daily check, SafeSpot schedules a local alarm and shows local notifications. No data is sent for this.</p>
-
-<h2>7. What we do not do</h2>
-<ul><li>We have no accounts and no servers that collect your data.</li><li>We do not sell or share personal data.</li><li>We do not collect your app list, files, contacts, messages or location.</li></ul>
-
-<h2>8. Children</h2>
-<p>SafeSpot is not directed at children under 13.</p>
-
-<h2>9. Open source</h2>
-<p>The source code is public: <a href="https://github.com/Micky9889900/safespot">github.com/Micky9889900/safespot</a>.</p>
-
-<h2>10. Changes and contact</h2>
-<p>If this policy changes, the new version will be posted on this page. For questions, contact the developer: <a href="mailto:safespot.crashreports@gmail.com">safespot.crashreports@gmail.com</a>.</p>
-</body></html>
+    <h2>4. Children's Privacy &amp; Contact</h2>
+    <p>This utility app is intended for a general audience and is not directed to children under 13. Questions? Email FrostCore Labs at <a href="mailto:safespot.crashreports@gmail.com">safespot.crashreports@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
